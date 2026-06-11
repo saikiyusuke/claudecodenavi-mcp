@@ -3,7 +3,7 @@ displayName: ClaudeCodeNavi MCP
 description: Claude Code specialized community platform MCP server. Search and share snippets, prompts, Q&A, SOS requests, services, and MCP server listings directly from your AI coding assistant.
 version: "1.0.2"
 homepage: https://claudecodenavi.jp
-repository: https://github.com/saikiyusuke/claudecodenavi-mcp
+repository: https://github.com/asicojp/claudecodenavi-mcp
 license: MIT
 author: ClaudeCodeNavi
 
